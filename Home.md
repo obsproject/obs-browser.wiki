@@ -1,1 +1,1 @@
-Welcome to the obs-browser wiki!
+Additional information for browser source and dock developers is available on the [obs-studio wiki](https://github.com/obsproject/obs-studio/wiki/Browser-source-development-and-debugging).
